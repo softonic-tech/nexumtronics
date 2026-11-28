@@ -1,0 +1,176 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/product/wireless-earbuds",
+      "destination": "/product/apple-iphone-8",
+      "permanent": true
+    },
+    {
+      "source": "/product/everyday-smartwatch",
+      "destination": "/product/logitech-mx-master-2s",
+      "permanent": true
+    },
+    {
+      "source": "/product/usb-c-charger",
+      "destination": "/product/samsung-galaxy-s9",
+      "permanent": true
+    },
+    {
+      "source": "/product/bluetooth-speaker",
+      "destination": "/product/jbl-flip-4-bluetooth-speaker",
+      "permanent": true
+    },
+    {
+      "source": "/product/over-ear-headphones",
+      "destination": "/product/samsung-galaxy-a14",
+      "permanent": true
+    },
+    {
+      "source": "/product/gaming-controller",
+      "destination": "/product/logitech-k380-wireless-keyboard",
+      "permanent": true
+    },
+    {
+      "source": "/product/compact-wireless-headphones",
+      "destination": "/product/sony-wh-ch520-headphones",
+      "permanent": true
+    },
+    {
+      "source": "/product/sport-smartwatch",
+      "destination": "/product/apple-watch-series-3",
+      "permanent": true
+    },
+    {
+      "source": "/product/mini-bluetooth-speaker",
+      "destination": "/product/anker-powercore-power-bank",
+      "permanent": true
+    },
+    {
+      "source": "/product/studio-wireless-headphones",
+      "destination": "/product/nintendo-switch-lite",
+      "permanent": true
+    },
+    {
+      "source": "/product/smartwatch-plus",
+      "destination": "/product/samsung-galaxy-tab-a8",
+      "permanent": true
+    },
+    {
+      "source": "/product/travel-bluetooth-speaker",
+      "destination": "/product/logitech-c920-webcam",
+      "permanent": true
+    },
+    {
+      "source": "/product/gaming-controller-lite",
+      "destination": "/product/xiaomi-smart-band-7",
+      "permanent": true
+    },
+    {
+      "source": "/product/wireless-earbuds-pro",
+      "destination": "/product/xbox-wireless-controller",
+      "permanent": true
+    },
+    {
+      "source": "/product/everyday-headphones",
+      "destination": "/product/crucial-x6-portable-ssd",
+      "permanent": true
+    },
+    {
+      "source": "/product/smartwatch-lite",
+      "destination": "/product/tp-link-archer-c6-router",
+      "permanent": true
+    },
+    {
+      "source": "/product/bluetooth-speaker-plus",
+      "destination": "/product/jbl-tune-520bt-headphones",
+      "permanent": true
+    },
+    {
+      "source": "/product/gaming-controller-plus",
+      "destination": "/product/razer-blackwidow-lite-keyboard",
+      "permanent": true
+    },
+    {
+      "source": "/product/over-ear-headphones-pro",
+      "destination": "/product/google-nest-hub-2nd-gen",
+      "permanent": true
+    },
+    {
+      "source": "/product/signature-smartwatch",
+      "destination": "/product/apple-macbook-pro-16-inch-2019",
+      "permanent": true
+    },
+    {
+      "source": "/product/studio-headphones-max",
+      "destination": "/product/apple-macbook-air-13-inch-2017",
+      "permanent": true
+    },
+    {
+      "source": "/product/home-bluetooth-speaker",
+      "destination": "/product/apple-iphone-se-2020",
+      "permanent": true
+    },
+    {
+      "source": "/product/adventure-smartwatch",
+      "destination": "/product/dell-latitude-7490-laptop",
+      "permanent": true
+    },
+    {
+      "source": "/product/premium-wireless-earbuds",
+      "destination": "/product/lenovo-thinkpad-t480-laptop",
+      "permanent": true
+    },
+    {
+      "source": "/product/gaming-controller-pro",
+      "destination": "/product/dell-p2419h-24-inch-monitor",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/app.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/catalog.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/styles.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}
